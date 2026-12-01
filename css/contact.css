@@ -177,48 +177,52 @@ header .kontak{
     }
     .join{
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
         align-items: center;
-
-    display: flex;
-    background-color: blanchedalmond;
-    align-items: center;
-    padding: 20px;
-    border-radius: 35px;
-
+        gap: 16px;
+        background-color: #f8f6f2;
+        border: 1px solid #e6e0d4;
+        padding: 20px 28px;
+        border-radius: 16px;
+        margin: 40px auto 32px;
     }
 
 .joh{
-    margin-top: 20px;
-        display: inline-block;
-        width: 200px;
-        height: 30px;
-        background-color: blanchedalmond;
-        border-radius: 30px;
-        font-size: 15px;
-        color: rgb(0, 0, 0);
-        letter-spacing: 0.2rem;
-        font-weight: 100px;
-        border: 2px solid rgb(0, 0, 0);
-        transition: 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 28px;
+        height: 40px;
+        background-color: #000000;
+        border-radius: 999px;
+        font-size: 13px;
+        color: #ffffff;
+        letter-spacing: 0.14rem;
+        font-weight: 500;
+        border: 1.5px solid #000000;
+        transition: 0.25s ease;
         cursor: pointer;
         text-decoration: none;
     }
 
     .joh:hover{
-        background-color: rgb(0, 0, 0);
-        color: rgb(255, 252, 252);
-        box-shadow: 0 0 25px burlywood;
+        background-color: transparent;
+        color: #000000;
+        box-shadow: none;
     }
 
 footer {
-    margin-top: 20px;
+    margin-top: 24px;
     width: 100%;
     background-color: blanchedalmond;
-    padding: 24px 40px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 28px 40px;
 }
 
 footer .last {
+    max-width: 1200px;
+    margin: 0 auto;
     color: #000000;
     display: flex;
     flex-wrap: wrap;
