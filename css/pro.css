@@ -114,6 +114,15 @@ body {
     .homepage h3 span{
         color: rgb(209, 228, 241);
     }
+    .typing-cursor {
+        display: inline-block;
+        margin-left: 2px;
+        animation: blink 0.8s infinite;
+    }
+    @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+    }
     .homepage p{
         font-size: 14px;
         line-height: 1.6;
