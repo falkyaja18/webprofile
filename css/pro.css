@@ -31,7 +31,7 @@ body {
 
 
     .navigation a {
-    font-family: dm seri;
+    font-family: 'DM Serif Text', serif;
     color: rgb(26, 25, 25);   
     font-size: 1.1em;
     position: relative;
@@ -59,21 +59,22 @@ body {
     transform: scaleX(1);
     }
     .homepage {
-    min-height: 100vh;
-    padding: 3rem 9% 5rem;
+    padding: 1.5rem 2rem;
+    color: white;
     }
 
     .wrapper {
     position: relative; 
-    padding: 30px;
-    width: 1500px;
-    height: 500px;  
-    background: transparent;
-    margin: 100px;
+    padding: 36px;
+    max-width: 1100px;
+    width: 90%;
+    min-height: 440px;
+    background: rgba(15, 15, 18, 0.35);
+    border-radius: 24px;
+    margin: 70px auto 20px;
     backdrop-filter: blur(20px);
     box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
-     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
     .wrapper:hover {
     transform: translateY(-10px); 
@@ -82,12 +83,14 @@ body {
 
     .bulet{
         position: absolute;
-        left: 90px;
+        left: 70px;
         top: 50%;
         transform: translateY(-50%);
-        width: 300px;
-        height: 300px;
+        width: 280px;
+        height: 280px;
+        object-fit: cover;
         border-radius: 50%;
+        border: 3px solid rgba(209, 228, 241, 0.35);
     }
     
     .p-2 h2{
@@ -101,40 +104,50 @@ body {
     }
     .homepage h2 span{
         color: rgb(209, 228, 241);
-        font-family: DM Seri;
+        font-family: 'DM Serif Text', serif;
     }
     .homepage h3{
          font-size: 30px;
        padding-top: 1px;
-       font-family: DM Seri;
+       font-family: 'DM Serif Text', serif;
     }
     .homepage h3 span{
         color: rgb(209, 228, 241);
     }
     .homepage p{
-        font-size: 13px;
+        font-size: 14px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.85);
     }
 
     
+.social-icons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 16px;
+}
+
 .social-icons a{
         display: inline-flex;
         justify-content: center;
         align-items: center;
-        width: 4 em;
-        height: 4 em;
-        background-color: transparent;
-        border: transparent;
+        width: 42px;
+        height: 42px;
+        background-color: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(209, 228, 241, 0.35);
         border-radius: 50%;
-        margin: 10px 10px 0 0;
+        font-size: 1.15rem;
+        text-decoration: none;
         transition: 0.3s ease;
         color: #fff;  
       }  
 
     .social-icons a:hover{
-        color: #fff;
-        transform: scale(1.2)translateY(-5px);
-        background-color: transparent;
-        box-shadow: 0 0 25px rgb(240, 240, 236);
+        color: #111;
+        transform: translateY(-4px) scale(1.08);
+        background-color: rgb(209, 228, 241);
+        box-shadow: 0 0 20px rgba(209, 228, 241, 0.6);
     }
 
     .btn{
