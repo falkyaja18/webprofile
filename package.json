@@ -1,0 +1,9 @@
+{
+  "name": "webprofile",
+  "version": "1.0.0",
+  "description": "Portfolio website - M Naufal Muzaky",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes live-server ."
+  }
+}
